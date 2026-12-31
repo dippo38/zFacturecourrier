@@ -10,10 +10,10 @@ class modZFacturecourrier extends DolibarrModules
 	public function __construct($db)
 	{
 		$this->db = $db;
-		$this->numero = 104520;
+		$this->numero = 504520;
 
 		$this->rights_class   = 'zfacturecourrier';
-		$this->family         = "technic";
+		$this->family         = "DIPPO";
 		$this->module_position = '92';
 		$this->name           = preg_replace('/^mod/i', '', get_class($this));
 		$this->description    = "ZFcModuleDesc";
